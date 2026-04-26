@@ -1,0 +1,14 @@
+# Assignment material
+Assignment_docs/
+
+# Data
+Data 1/
+
+# Exported notebooks
+*.html
+
+# Scratch notebooks
+test-gps.ipynb
+
+# Transfer notes
+TRANSFER_GRADE5.md
